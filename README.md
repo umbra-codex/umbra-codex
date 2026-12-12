@@ -6,7 +6,9 @@
   Banner GIF:        VirtuaVerse shop by Valenberg, https://valenberg.com (via Giphy)
   Tech Stack icons:  https://github.com/tandpfun/skill-icons (https://skillicons.dev)
                      Helm, X and Bluesky tiles are custom, in assets/, built from https://simpleicons.org
-  Streak card:       https://github.com/DenverCoder1/github-readme-streak-stats
+  Streak card:       https://github.com/DenverCoder1/github-readme-streak-stats,
+                     saved hourly by scripts/streak-card.ts
+                     (workflow: .github/workflows/streak-card.yml)
   Stats card:        https://github.com/vn7n24fzkq/github-profile-summary-cards
                      (workflow: .github/workflows/summary-cards.yml)
   Languages card:    our own generator, scripts/languages-card.ts
@@ -64,7 +66,7 @@
 <h2 align="center">GitHub Stats</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=umbra-codex&theme=tokyonight&hide_border=true&v=2" alt="GitHub Streak" />
+  <img src="./assets/streak-card.svg" alt="GitHub Streak" />
 </p>
 
 <p align="center">
